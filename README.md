@@ -220,7 +220,7 @@ At the end of each run, the script prints a summary showing the total number of 
 This script went through a few iterations before working correctly. Below are the real errors encountered during development and how each one was resolved.
 
 <p>
-![ImportExcel error](Error_Message.PNG)
+![ImportExcel error](Error%20Message.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script failed at launch because the ImportExcel PowerShell module was not installed on the target machine. Since the script depends on this module to read/write Excel data, it cannot continue without it. <br/>
