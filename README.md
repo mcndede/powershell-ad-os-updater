@@ -191,7 +191,7 @@ The script will:
 <h2>Script Walkthrough</h2>
 
 <p>
-<img src="https://us-east.storage.cloudconvert.com/tasks/6ca492b5-e3a2-4f9b-8371-5069cededee5/Searching.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20260528%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20260528T234717Z&X-Amz-Expires=86400&X-Amz-Signature=a45d39085d02ee05c5da2c602c95f098829712f139522fffa2924cce7a6a90f0&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Searching.png%22&response-content-type=image%2Fpng&x-id=GetObject" height="80%" width="80%" alt="Script running in PowerShell terminal"/>
+![Searching AD for devices](Searching.PNG)
 </p>
 <p>
 When the script runs, it searches each device name against the first domain (corp.company.com) and falls back to the second (net.company.com) if not found. Each result is printed to the console in real time so you can follow along as it processes the list.
@@ -199,7 +199,7 @@ When the script runs, it searches each device name against the first domain (cor
 <br />
 
 <p>
-<img src="https://us-east.storage.cloudconvert.com/tasks/80ca12a8-2e1c-472a-9cf7-3cca1e467afe/Excel%20Sheet.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20260529%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20260529T030127Z&X-Amz-Expires=86400&X-Amz-Signature=6df4ac9c685a1ca7af2bfaf5626043557a074f99f9a440d13680523863309e27&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Excel%20Sheet.png%22&response-content-type=image%2Fpng&x-id=GetObject" height="80%" width="80%" alt="Excel file with OS column filled in"/>
+![Excel results](Excel_Sheet.PNG)
 </p>
 <p>
 Once complete, the Excel file is saved with the OS column filled in for every device that was found in AD. Devices not found in either domain are flagged in the console output with a warning so nothing gets silently skipped.
@@ -207,7 +207,8 @@ Once complete, the Excel file is saved with the OS column filled in for every de
 <br />
 
 <p>
-<img src="https://us-east.storage.cloudconvert.com/tasks/2354629c-d87e-491e-aa10-9d9d1c56a806/Summary.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20260529%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20260529T030234Z&X-Amz-Expires=86400&X-Amz-Signature=38acc303417887673dcf519ae536f1f9cf00af1fc71ecebfac8c86b25cd08ab8&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Summary.png%22&response-content-type=image%2Fpng&x-id=GetObject" height="80%" width="80%" alt="Script summary showing updated and not found counts"/>
+
+![Run summary](Summary.PNG)
 </p>
 <p>
 At the end of each run, the script prints a summary showing the total number of devices updated and the number not found across either domain.
@@ -219,7 +220,7 @@ At the end of each run, the script prints a summary showing the total number of 
 This script went through a few iterations before working correctly. Below are the real errors encountered during development and how each one was resolved.
 
 <p>
-<img src="https://us-east.storage.cloudconvert.com/tasks/0633fc27-a76d-466b-8fe2-b247326d8998/Error%20Message.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20260529%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20260529T045947Z&X-Amz-Expires=86400&X-Amz-Signature=ce374131eee25307b9a33e3ba892459a34d752e0c9702f7962b8e4004d2cb9fb&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Error%20Message.png%22&response-content-type=image%2Fpng&x-id=GetObject" height="80%" width="80%" alt="Error screenshot"/>
+![ImportExcel error](Error_Message.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script failed at launch because the ImportExcel PowerShell module was not installed on the target machine. Since the script depends on this module to read/write Excel data, it cannot continue without it. <br/>
@@ -228,7 +229,7 @@ This script went through a few iterations before working correctly. Below are th
 <br />
 
 <p>
-<img src="https://us-east.storage.cloudconvert.com/tasks/01c9f91c-be74-4986-ae49-6341bf8b4230/Error%202%20from%20module%201.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20260529%2Fva%2Fs3%2Faws4_request&X-Amz-Date=20260529T060642Z&X-Amz-Expires=86400&X-Amz-Signature=87907ef40a7d22d553734666d5cfaffaaa4a363babf028a6e8252296ea606a48&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Error%202%20from%20module%201.png%22&response-content-type=image%2Fpng&x-id=GetObject"/>
+![ReadKey error](Error_2_from_module_1.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script crashed when it hit the "press any key to continue" pause at line 19. The method it used to wait for a keypress is not supported in every PowerShell environment.<br/>
