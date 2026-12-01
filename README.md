@@ -1,4 +1,4 @@
-powershell.png
+![PowerShell](powershell.png)
 
 <h1>PowerShell AD OS Updater</h1>
 A two-script PowerShell automation tool that queries Active Directory across multiple domains and bulk-updates an Excel spreadsheet with the current Operating System for each device, no manual lookups required.
