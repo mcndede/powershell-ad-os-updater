@@ -191,6 +191,7 @@ The script will:
 <h2>Script Walkthrough</h2>
 
 <p>
+    
 ![Searching AD for devices](Searching.PNG)
 </p>
 <p>
@@ -199,7 +200,8 @@ When the script runs, it searches each device name against the first domain (cor
 <br />
 
 <p>
-![Excel results](Excel Sheet.PNG)
+    
+![Excel results](Excel_Sheet.PNG)
 </p>
 <p>
 Once complete, the Excel file is saved with the OS column filled in for every device that was found in AD. Devices not found in either domain are flagged in the console output with a warning so nothing gets silently skipped.
@@ -220,6 +222,7 @@ At the end of each run, the script prints a summary showing the total number of 
 This script went through a few iterations before working correctly. Below are the real errors encountered during development and how each one was resolved.
 
 <p>
+    
 ![ImportExcel error](Error%20Message.PNG)
 </p>
 <p>
@@ -229,6 +232,7 @@ This script went through a few iterations before working correctly. Below are th
 <br />
 
 <p>
+    
 ![ReadKey error](Error_2_from_module_1.PNG)
 </p>
 <p>
