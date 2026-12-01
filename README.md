@@ -201,7 +201,7 @@ When the script runs, it searches each device name against the first domain (cor
 
 <p>
     
-![Excel results](Excel_Sheet.PNG)
+![Excel results](Excel%20Sheet.PNG)
 </p>
 <p>
 Once complete, the Excel file is saved with the OS column filled in for every device that was found in AD. Devices not found in either domain are flagged in the console output with a warning so nothing gets silently skipped.
