@@ -233,7 +233,7 @@ This script went through a few iterations before working correctly. Below are th
 
 <p>
     
-![ReadKey error](Error%202%20from%20module%20%201.png)
+![ReadKey error](Error%202%20from%20module%201.png)
 </p>
 <p>
 <strong>Cause:</strong> The script crashed when it hit the "press any key to continue" pause at line 19. The method it used to wait for a keypress is not supported in every PowerShell environment.<br/>
