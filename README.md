@@ -5,6 +5,8 @@ A two-script PowerShell automation tool that queries Active Directory across mul
 
 Built to solve a real-world Desktop Support problem: updating large device lists with accurate OS data without touching each machine individually.
 
+> **Note:** Domain names, device names, and usernames in this repo and its screenshots are placeholders. No real environment data is included.
+
 <h2>Environments and Technologies Used</h2>
 
 - Windows PowerShell 5.1
@@ -223,7 +225,7 @@ This script went through a few iterations before working correctly. Below are th
 
 <p>
     
-!![ImportExcel error](Error_Message.PNG)
+![ImportExcel error](Error_Message.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script failed at launch because the ImportExcel PowerShell module was not installed on the target machine. Since the script depends on this module to read/write Excel data, it cannot continue without it. <br/>
@@ -233,7 +235,7 @@ This script went through a few iterations before working correctly. Below are th
 
 <p>
     
-!![ReadKey error](Error_2_from_module_1.PNG)
+![ReadKey error](Error_2_from_module_1.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script crashed when it hit the "press any key to continue" pause at line 19. The method it used to wait for a keypress is not supported in every PowerShell environment.<br/>
