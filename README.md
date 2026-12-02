@@ -192,7 +192,7 @@ The script will:
 
 <p>
     
-![Searching AD for devices](search%281%29.png)
+![Searching AD for devices](Searching(1).PNG)
 </p>
 <p>
 When the script runs, it searches each device name against the first domain (corp.company.com) and falls back to the second (net.company.com) if not found. Each result is printed to the console in real time so you can follow along as it processes the list.
