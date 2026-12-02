@@ -192,7 +192,7 @@ The script will:
 
 <p>
     
-![Searching AD for devices](Searching.PNG)
+![Searching AD for devices](Searching_1.PNG)
 </p>
 <p>
 When the script runs, it searches each device name against the first domain (corp.company.com) and falls back to the second (net.company.com) if not found. Each result is printed to the console in real time so you can follow along as it processes the list.
@@ -201,7 +201,7 @@ When the script runs, it searches each device name against the first domain (cor
 
 <p>
     
-![Excel results](Excel%20Sheet.PNG)
+![Excel results](Excel_Sheet.PNG)
 </p>
 <p>
 Once complete, the Excel file is saved with the OS column filled in for every device that was found in AD. Devices not found in either domain are flagged in the console output with a warning so nothing gets silently skipped.
@@ -223,7 +223,7 @@ This script went through a few iterations before working correctly. Below are th
 
 <p>
     
-![ImportExcel error](Error%20Message.PNG)
+!![ImportExcel error](Error_Message.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script failed at launch because the ImportExcel PowerShell module was not installed on the target machine. Since the script depends on this module to read/write Excel data, it cannot continue without it. <br/>
@@ -233,7 +233,7 @@ This script went through a few iterations before working correctly. Below are th
 
 <p>
     
-![ReadKey error](Error%202%20from%20module%201.PNG)
+!![ReadKey error](Error_2_from_module_1.PNG)
 </p>
 <p>
 <strong>Cause:</strong> The script crashed when it hit the "press any key to continue" pause at line 19. The method it used to wait for a keypress is not supported in every PowerShell environment.<br/>
